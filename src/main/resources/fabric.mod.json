@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "auramod",
+	"version": "${version}",
+	"name": "Aura Mod",
+	"description": "Client-side custom auras and a username companion that follows you, with an in-game menu.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.auramod.AuraMod"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
