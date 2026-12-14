@@ -48,6 +48,6 @@ public class CompanionEntity extends OtherClientPlayerEntity {
 	@Override public boolean canHit() { return false; }
 	@Override public boolean isAttackable() { return false; }
 	@Override public boolean isCollidable(Entity other) { return false; }
-	@Override public boolean shouldRenderName() { return Config.I.companion.showName; }
-	@Override public boolean isCustomNameVisible() { return Config.I.companion.showName; }
+    @Override public boolean shouldRenderName() { return com.auramod.Config.I.companion.showName; }
+    @Override public boolean isCustomNameVisible() { return com.auramod.Config.I.companion.showName; }
 }
